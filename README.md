@@ -8,17 +8,27 @@ This project demonstrates basic system troubleshooting and diagnostics using bui
 ### Task Manager
 - Monitored CPU and memory usage to understand system performance.
 
+![Task Manager](taskmanager.png)
+
 ### System Information (msinfo32)
 - Reviewed system specifications including OS version and hardware details.
+
+![System Info](systeminformation.png)
 
 ### Disk Space Check
 - Analyzed storage usage to identify potential performance issues.
 
+![Disk Space](diskspace.png)
+
 ### Services (services.msc)
 - Observed running background services and system processes.
 
+![Services](services.png)
+
 ### System File Checker (sfc /scannow)
 - Scanned for and verified integrity of system files.
+
+![SFC Scan](scannow.png)
 
 ## What I Learned
 - How to monitor system performance
