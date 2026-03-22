@@ -1,5 +1,8 @@
 # Windows Troubleshooting & System Diagnostics Lab
 
+## Purpose
+This project was created to build hands-on experience with Windows system troubleshooting and IT support tasks.
+
 ## Overview
 This project demonstrates basic system troubleshooting and diagnostics using built-in Windows tools.
 
@@ -35,3 +38,6 @@ This project demonstrates basic system troubleshooting and diagnostics using bui
 - How to check system configurations
 - How to identify potential system issues
 - Basic Windows troubleshooting techniques
+
+## Note
+Sensitive system information has been masked for security and privacy purposes.
